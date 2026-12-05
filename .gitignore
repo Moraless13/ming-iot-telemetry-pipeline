@@ -1,0 +1,26 @@
+# Ignorar contenido de las carpetas principales de datos
+influxdb/*
+influxdb2-data/*
+mosquitto/*
+# Ignorar todo dentro de node-red y luego abrir solo el camino hasta flows.json
+node-red/*
+!node-red/data/
+node-red/data/*
+!node-red/data/flows.json
+grafana/data/*
+
+# Permitir mantener los archivos .gitkeep
+!**/data/.gitkeep
+!**/log/.gitkeep
+!influxdb/.gitkeep
+!influxdb2-data/.gitkeep
+!mosquitto/.gitkeep
+!node-red/.gitkeep
+
+# Archivos de configuración y entornos
+*.bolt
+*.sqlite
+.env*
+
+# Ignorar credenciales e información sensible de Mosquitto
+mosquitto/config/passwd
