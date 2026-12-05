@@ -21,6 +21,7 @@ grafana/data/*
 *.bolt
 *.sqlite
 .env*
+!.env_example
 
 # Ignorar credenciales e información sensible de Mosquitto
 mosquitto/config/passwd
