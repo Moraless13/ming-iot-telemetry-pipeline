@@ -28,7 +28,7 @@ Este proyecto implementa un pipeline desacoplado y reproducible con la arquitect
 - **Infraestructura (Docker Compose):** orquesta los servicios en una red interna aislada con volúmenes persistentes y variables de entorno / secrets.
 
 
-![Flujo ETL en Node-RED](docs/images/nodered-flow.png) 
+![Flujo ETL en Node-RED](docs/images/nodered_flow.png) 
 
 ## Cómo lanzarlo
 
@@ -75,7 +75,7 @@ Este proyecto implementa un pipeline desacoplado y reproducible con la arquitect
 - **Seguridad y persistencia:** comunicación entre contenedores por red interna Docker y externalización de credenciales mediante `.env` y variables/archivos de configuración.
 
 
-![Series temporales en InfluxDB v2](docs/images/influxdb-explorer.png) 
+![Series temporales en InfluxDB v2](docs/images/influxdb_explorer.png) 
 
 ## Variables de entorno principales
 
