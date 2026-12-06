@@ -42,7 +42,7 @@ Este proyecto implementa un pipeline desacoplado y reproducible con la arquitect
 1. **Clona el repositorio:**
    ```bash
    git clone https://github.com/Moraless13/ming-iot-telemetry-pipeline.git
-   cd Tarea1.SBD
+   cd ming-iot-telemetry-pipeline
    ```
 2. **Configura las variables de entorno (sin subir credenciales reales):**
    ```bash
